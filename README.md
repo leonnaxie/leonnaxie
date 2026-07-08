@@ -1,9 +1,8 @@
 <div align="center">
   <img src="https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUycWVxc2c0d3YwZDVpOGgzeG8wbWlqYjZ4am12azd3cHF5bnNzMndkcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/KbdF8DCgaoIVC8BHTK/giphy-downsized-medium.gif" alt="glasses cat" height="250" width="250" />
-  <div>hi i'm leonna!</div>
+  <h1>hi i'm leonna!</h1>
 </div>
 
-<hr>
 
 **about me**
 <ul>
