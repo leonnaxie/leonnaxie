@@ -6,7 +6,7 @@
 
 **about me**
 <ul>
-  <li>🐊 CS 2029 @ University of Florida</li>
+  <li>🐊 CS @ University of Florida</li>
   <li>🤖 Interested in fullstack, web dev, AI/ML</li>
   <li>📫 <a href=#>2007leonna@gmail.com</a> <a href="https://www.linkedin.com/in/leonnaxie" target="blank">
   <img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" />
